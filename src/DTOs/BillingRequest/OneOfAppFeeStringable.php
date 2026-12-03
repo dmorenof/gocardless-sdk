@@ -7,14 +7,17 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
 final class OneOfAppFeeStringable extends \Dmorenof\SdkRuntime\OneOf
 {
     protected const array TYPES = ['string', 'int'];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
-            'nullable' => true,
+            'json' => [
+                'string',
+                'null',
+            ],
         ],
         [
-            'kind' => 'integer',
+            'json' => [
+                'integer',
+            ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }

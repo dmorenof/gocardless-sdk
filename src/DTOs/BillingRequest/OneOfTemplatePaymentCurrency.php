@@ -6,16 +6,17 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
 
 final class OneOfTemplatePaymentCurrency extends \Dmorenof\SdkRuntime\OneOf
 {
-    protected const array TYPES = ['string'];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array TYPES = ['string', 'null'];
+    protected const array SELECTOR = [
         [
-            'kind' => 'reference',
-            'ref' => 'billing_request_payment_currency',
+            'json' => [
+                'string',
+            ],
         ],
-    ];
-    protected const array SCHEMA_DEFINITIONS = [
-        'billing_request_payment_currency' => [
-            'kind' => 'string',
+        [
+            'json' => [
+                'null',
+            ],
         ],
     ];
 }
