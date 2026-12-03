@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.2.0] — 2026-12-03
+
+Regenerated with sdk-generator 1.19.0 on `sdk-generator/sdk-runtime` `^1.16.0`: the 20 anyOf/oneOf classes say which branch a value belongs to by its marks (JSON type, required members, members with a few fixed values) instead of carrying the schemas of the models they reach. The same branches are picked as before.
+
 ## [0.1.2] — 2026-12-03
 
 New package name: `sdk-generator/gocardless-sdk`. The repository moved to the [sdk-generator](https://github.com/sdk-generator) organization; install it with `composer require sdk-generator/gocardless-sdk`. The package declares `replace: dmorenof/gocardless-sdk`, and `dmorenof/gocardless-sdk` is abandoned in favour of the new name. Requires `sdk-generator/sdk-runtime` `^1.15.0` (the new name of `dmorenof/sdk-runtime`). The namespace and the code are unchanged.

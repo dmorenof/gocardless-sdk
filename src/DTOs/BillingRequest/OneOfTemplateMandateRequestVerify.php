@@ -6,21 +6,24 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
 
 final class OneOfTemplateMandateRequestVerify extends \Dmorenof\SdkRuntime\OneOf
 {
-    protected const array TYPES = [\GoCardlessSDK\Enums\BillingRequest\MandateRequestVerify::class];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array TYPES = [\GoCardlessSDK\Enums\BillingRequest\MandateRequestVerify::class, 'null'];
+    protected const array SELECTOR = [
         [
-            'kind' => 'reference',
-            'ref' => 'billing_request_mandate_request_verify',
+            'json' => [
+                'string',
+            ],
+            'rules' => [
+                'enum' => [
+                    'always',
+                    'minimum',
+                    'recommended',
+                    'when_available',
+                ],
+            ],
         ],
-    ];
-    protected const array SCHEMA_DEFINITIONS = [
-        'billing_request_mandate_request_verify' => [
-            'kind' => 'string',
-            'enum' => [
-                'always',
-                'minimum',
-                'recommended',
-                'when_available',
+        [
+            'json' => [
+                'null',
             ],
         ],
     ];
