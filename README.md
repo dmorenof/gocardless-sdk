@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 [![PHP 8.4+](https://img.shields.io/badge/PHP-8.4%2B-777bb4.svg)](composer.json)
 [![PHPStan level max](https://img.shields.io/badge/PHPStan-level%20max-brightgreen.svg)](phpstan.neon)
-[![Packagist](https://img.shields.io/packagist/v/dmorenof/gocardless-sdk.svg)](https://packagist.org/packages/dmorenof/gocardless-sdk)
+[![Packagist](https://img.shields.io/packagist/v/sdk-generator/gocardless-sdk.svg)](https://packagist.org/packages/sdk-generator/gocardless-sdk)
 
 **GoCardless direct debit, instant bank payments and billing requests as typed PHP.**
 
@@ -16,7 +16,7 @@ Customers, mandates, payments, subscriptions, billing requests, payouts and refu
 - 138 operations from the official contract, with typed models for every resource.
 - Query objects such as `metadata` are sent as `metadata[key]=value`; `limit` accepts an integer or a string, as the API does.
 - Errors arrive as typed exceptions you can catch by kind.
-- **Generated from the contract, never edited by hand.** `src/` is produced from `contract/gocardless.json` by [sdk-generator](https://github.com/dmorenof/sdk-generator) on top of the shared [sdk-runtime](https://github.com/dmorenof/sdk-runtime): when the contract changes you regenerate, you do not patch.
+- **Generated from the contract, never edited by hand.** `src/` is produced from `contract/gocardless.json` by [sdk-generator](https://github.com/sdk-generator/sdk-generator) on top of the shared [sdk-runtime](https://github.com/sdk-generator/sdk-runtime): when the contract changes you regenerate, you do not patch.
 - **Typed end to end.** 138 operations and 510 typed request, answer and model classes. A request is a model whose fields are checked where you assign them (PHP 8.4 property hooks); an answer is a model; a list is a typed collection. PHPStan at the maximum level reports no error on the whole SDK.
 - **One way to fail.** An HTTP answer the contract does not declare as success is an `ApiException` that keeps the raw response and, when the API documents it, the decoded error as a model. Network failures keep their own type.
 - **Production controls included.** PSR-18 HTTP client (Guzzle by default), timeouts (30 s / 10 s by default), retries with `Retry-After`, redirect policy, middleware and per-environment servers, all in one `Configuration` object.
@@ -26,7 +26,7 @@ Customers, mandates, payments, subscriptions, billing requests, payouts and refu
 PHP 8.4 or later.
 
 ```bash
-composer require dmorenof/gocardless-sdk
+composer require sdk-generator/gocardless-sdk
 ```
 
 ## Quick start
@@ -101,7 +101,7 @@ try {
 
 - [Operations catalog](docs/OPERATIONS.md)
 - [Vendor documentation](https://docs.gocardless.com/api-reference)
-- [sdk-runtime](https://github.com/dmorenof/sdk-runtime) (what every SDK shares) and [sdk-generator](https://github.com/dmorenof/sdk-generator)
+- [sdk-runtime](https://github.com/sdk-generator/sdk-runtime) (what every SDK shares) and [sdk-generator](https://github.com/sdk-generator/sdk-generator)
 - [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md)
 
 ## License
