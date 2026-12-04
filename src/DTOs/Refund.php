@@ -11,7 +11,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * GoCardless will notify you via a [webhook](https://docs.gocardless.com/docs/api-reference/webhooks) whenever a refund is created, and will update the `amount_refunded` property of the payment.
  */
-final class Refund extends \Dmorenof\SdkRuntime\DTO
+final class Refund extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequests\ByBillingRequestId\Actions\SelectInstitution\Post;
 
-final class BillingRequestsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillingRequestsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country_code',

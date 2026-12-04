@@ -11,7 +11,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * Not all institutions support both Payment Initiation (PIS) and Account Information (AIS) services.
  */
-final class Institution extends \Dmorenof\SdkRuntime\DTO
+final class Institution extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

@@ -16,7 +16,7 @@ namespace GoCardlessSDK\DTOs\Customer;
  * [bank_details_lookups](https://docs.gocardless.com/docs/api-reference/bank-details-lookup#perform-a-bank-details-lookup),
  * before proceeding with creating the accounts
  */
-final class BankAccount extends \Dmorenof\SdkRuntime\DTO
+final class BankAccount extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

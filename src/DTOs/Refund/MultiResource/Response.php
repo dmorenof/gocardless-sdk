@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Refund\MultiResource;
 /**
  * RefundMultiResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Refund\PaginationMeta $meta;
     public \GoCardlessSDK\Collections\Event\Linked\RefundsCollection $refunds;
@@ -16,7 +16,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'meta' => $value instanceof \stdClass ? $this->meta = new \GoCardlessSDK\DTOs\Refund\PaginationMeta($value) : parent::assignMember($name, $value),
-            'refunds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->refunds = new \GoCardlessSDK\Collections\Event\Linked\RefundsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \GoCardlessSDK\DTOs\Refund::class)) : parent::assignMember($name, $value),
+            'refunds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->refunds = new \GoCardlessSDK\Collections\Event\Linked\RefundsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \GoCardlessSDK\DTOs\Refund::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

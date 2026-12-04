@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BankAuthorisations\Post;
 
-final class BankAuthorisationsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BankAuthorisationsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'links',

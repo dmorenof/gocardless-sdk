@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams;
 
-final class Creditors extends \Dmorenof\SdkRuntime\DTO
+final class Creditors extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

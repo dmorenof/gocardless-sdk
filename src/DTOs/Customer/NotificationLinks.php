@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Customer;
 /**
  * CustomerNotificationLinks
  */
-final class NotificationLinks extends \Dmorenof\SdkRuntime\DTO
+final class NotificationLinks extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customer',

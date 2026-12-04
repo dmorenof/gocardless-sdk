@@ -10,7 +10,7 @@ namespace GoCardlessSDK\DTOs;
  * Events are stored for all webhooks. An event refers to a resource which has been updated, for example a payment which has been collected, or a mandate which has been transferred. Event creation is an asynchronous process, so it can take some time between an action occurring and its corresponding event getting included in API responses. See [here](https://docs.gocardless.com/docs/api-reference/events) for a complete list of event types.
  * <p class="notice"><strong>Important</strong>: Events older than 18 months will be archived and no longer accessible via the API or exports. Archival will begin no sooner than 1 August 2026 in sandbox environments, and no sooner than 1 October 2026 in live environments. Events within the 18-month window are unaffected. If you need archived data, contact GoCardless support.</p>
  */
-final class Event extends \Dmorenof\SdkRuntime\DTO
+final class Event extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

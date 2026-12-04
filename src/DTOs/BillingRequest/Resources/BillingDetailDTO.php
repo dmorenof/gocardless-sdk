@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\Resources;
 /**
  * Embedded customer billing detail
  */
-final class BillingDetailDTO extends \Dmorenof\SdkRuntime\DTO
+final class BillingDetailDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'address_line1' => [

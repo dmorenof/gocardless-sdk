@@ -22,7 +22,7 @@ namespace GoCardlessSDK\DTOs\Payout;
  * <code>410 Gone</code>.
  *
  */
-final class Item extends \Dmorenof\SdkRuntime\DTO
+final class Item extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

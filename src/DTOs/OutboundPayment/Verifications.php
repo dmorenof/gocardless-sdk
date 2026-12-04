@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\OutboundPayment;
  *
  * Contains details of the verifications performed for the outbound payment
  */
-final class Verifications extends \Dmorenof\SdkRuntime\DTO
+final class Verifications extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Checks if the recipient owns the provided bank account

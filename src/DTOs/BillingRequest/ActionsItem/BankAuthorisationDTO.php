@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\ActionsItem;
 /**
  * Describes the behaviour of bank authorisations, for the bank_authorisation action
  */
-final class BankAuthorisationDTO extends \Dmorenof\SdkRuntime\DTO
+final class BankAuthorisationDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Which authorisation adapter will be used to power these authorisations (GoCardless internal use only)

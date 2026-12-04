@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\SchemeIdentifiers\Post;
 
-final class SchemeIdentifiersRequest extends \Dmorenof\SdkRuntime\DTO
+final class SchemeIdentifiersRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'name',

@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Bank;
  *
  * Create a bank account holder verification for a bank account.
  */
-final class AccountHolderVerification extends \Dmorenof\SdkRuntime\DTO
+final class AccountHolderVerification extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

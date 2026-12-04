@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
 /**
  * BillingRequestLinks
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * (Optional) ID of associated account information request

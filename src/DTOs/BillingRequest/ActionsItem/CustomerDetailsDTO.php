@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\ActionsItem;
 /**
  * Additional parameters to help complete the collect_customer_details action
  */
-final class CustomerDetailsDTO extends \Dmorenof\SdkRuntime\DTO
+final class CustomerDetailsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Default customer country code, as determined by scheme and payer location

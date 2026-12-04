@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\OutboundPayment\Verifications;
 /**
  * Checks if the recipient owns the provided bank account
  */
-final class HolderVerificationDTO extends \Dmorenof\SdkRuntime\DTO
+final class HolderVerificationDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The actual account name returned by the recipient's bank, populated only in the case of a partial match.

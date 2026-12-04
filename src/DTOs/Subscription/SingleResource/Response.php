@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Subscription\SingleResource;
 /**
  * SubscriptionSingleResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Subscription $subscriptions;
 

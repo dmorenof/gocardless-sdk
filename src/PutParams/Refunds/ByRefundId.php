@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PutParams\Refunds;
 
-final class ByRefundId extends \Dmorenof\SdkRuntime\DTO
+final class ByRefundId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

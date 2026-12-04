@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Mandate;
 
-final class OneOfPdfSubscriptionAmount extends \Dmorenof\SdkRuntime\OneOf
+final class OneOfPdfSubscriptionAmount extends \SDKGenerator\Runtime\OneOf
 {
     protected const array TYPES = ['string', 'int'];
     protected const array SELECTOR = [

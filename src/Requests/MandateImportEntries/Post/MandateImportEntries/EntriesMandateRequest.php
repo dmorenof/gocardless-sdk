@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\MandateImportEntries\Post\MandateImportEntries;
 
-final class EntriesMandateRequest extends \Dmorenof\SdkRuntime\DTO
+final class EntriesMandateRequest extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\Enums\Mandate\AuthorisationSource $authorisation_source;
     public \GoCardlessSDK\DTOs\Customer\Metadata $metadata;

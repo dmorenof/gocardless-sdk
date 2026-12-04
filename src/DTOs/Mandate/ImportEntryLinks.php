@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Mandate;
  *
  * Related resources
  */
-final class ImportEntryLinks extends \Dmorenof\SdkRuntime\DTO
+final class ImportEntryLinks extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'mandate_import',

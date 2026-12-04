@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\Payment;
  *
  * Request for a one-off strongly authorised payment
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

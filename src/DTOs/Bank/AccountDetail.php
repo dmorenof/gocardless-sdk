@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Bank;
  *
  * Retrieve bank account details in JWE encrypted format
  */
-final class AccountDetail extends \Dmorenof\SdkRuntime\DTO
+final class AccountDetail extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'protected' => 'protected_',

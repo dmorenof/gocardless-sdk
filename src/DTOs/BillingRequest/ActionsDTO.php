@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\BillingRequest;
 
-final class ActionsDTO extends \Dmorenof\SdkRuntime\DTO
+final class ActionsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * List of country codes supported for collecting bank account details, for the collect_bank_account action

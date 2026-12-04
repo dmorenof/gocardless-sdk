@@ -12,7 +12,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
  * See [create (with schedule)](https://docs.gocardless.com/docs/api-reference/instalment-schedule#create-with-schedule)
  *
  */
-final class InstalmentsWithScheduleStringable extends \Dmorenof\SdkRuntime\DTO
+final class InstalmentsWithScheduleStringable extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amounts',

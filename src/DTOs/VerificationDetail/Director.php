@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\VerificationDetail;
  *
  * A primary director of the company represented by the creditor.
  */
-final class Director extends \Dmorenof\SdkRuntime\DTO
+final class Director extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'city',

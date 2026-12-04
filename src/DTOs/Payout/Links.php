@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Payout;
 /**
  * PayoutLinks
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of [creditor](https://docs.gocardless.com/docs/api-reference/creditor) who will receive this payout, i.e. the owner of the `creditor_bank_account`.

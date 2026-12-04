@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Payments\Get\Query;
 
-final class ChargeDateDTO extends \Dmorenof\SdkRuntime\DTO
+final class ChargeDateDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Limit to records where the payment was or will be collected from the customer's bank account after the specified date.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PutParams\Payments;
 
-final class ByPaymentId extends \Dmorenof\SdkRuntime\DTO
+final class ByPaymentId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * Customer objects hold the contact details for a customer. A customer can have several [customer bank accounts](https://docs.gocardless.com/docs/api-reference/customer-bank-account), which in turn can have several Direct Debit [mandates](https://docs.gocardless.com/docs/api-reference/mandate).
  */
-final class Customer extends \Dmorenof\SdkRuntime\DTO
+final class Customer extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'address_line1' => [

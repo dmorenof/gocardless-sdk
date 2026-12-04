@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\OutboundPayment;
  *
  * Cursor pagination information
  */
-final class ImportPaginationMeta extends \Dmorenof\SdkRuntime\DTO
+final class ImportPaginationMeta extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cursors',

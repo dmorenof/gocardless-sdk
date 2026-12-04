@@ -32,7 +32,7 @@ namespace GoCardlessSDK\DTOs\Mandate;
  *
  * <p class="restricted-notice"><strong>Restricted</strong>: This API is currently only available for approved integrators - please <a href="mailto:help&#64;gocardless.com">get in touch</a> if you would like to use this API.</p>
  */
-final class Import extends \Dmorenof\SdkRuntime\DTO
+final class Import extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'created_at',

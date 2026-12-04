@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\RedirectFlow\SingleResource;
 /**
  * RedirectFlowSingleResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\RedirectFlow $redirect_flows;
 

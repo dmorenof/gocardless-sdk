@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Mandate;
  *
  * Mandate PDFs allow you to easily display [scheme-rules compliant](https://docs.gocardless.com/docs/api-reference/compliance-requirements) Direct Debit mandates to your customers.
  */
-final class Pdf extends \Dmorenof\SdkRuntime\DTO
+final class Pdf extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

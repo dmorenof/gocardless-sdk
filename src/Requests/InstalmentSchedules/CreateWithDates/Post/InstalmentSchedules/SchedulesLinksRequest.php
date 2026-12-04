@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\InstalmentSchedules\CreateWithDates\Post\InstalmentSchedules;
 
-final class SchedulesLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class SchedulesLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'mandate',

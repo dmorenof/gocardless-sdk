@@ -9,6 +9,6 @@ namespace GoCardlessSDK\DTOs\Webhook;
  *
  * The headers sent with the response from the webhook URL
  */
-final class ResponseHeaders extends \Dmorenof\SdkRuntime\DTO
+final class ResponseHeaders extends \SDKGenerator\Runtime\DTO
 {
 }

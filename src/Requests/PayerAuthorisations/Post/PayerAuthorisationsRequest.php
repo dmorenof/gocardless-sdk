@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\PayerAuthorisations\Post;
 
-final class PayerAuthorisationsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PayerAuthorisationsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bank_account',

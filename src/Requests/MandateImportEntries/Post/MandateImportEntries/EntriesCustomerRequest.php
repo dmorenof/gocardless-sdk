@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\MandateImportEntries\Post\MandateImportEntries;
 
-final class EntriesCustomerRequest extends \Dmorenof\SdkRuntime\DTO
+final class EntriesCustomerRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'address_line2' => [

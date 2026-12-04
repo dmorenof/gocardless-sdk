@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BankAccountHolderVerifications\Post;
 
-final class HolderVerificationsRequest extends \Dmorenof\SdkRuntime\DTO
+final class HolderVerificationsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'links',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\Subscriptions\BySubscriptionId\Actions;
 
-final class Pause extends \Dmorenof\SdkRuntime\DTO
+final class Pause extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\WithActionSingleResource;
 /**
  * BillingRequestWithActionSingleResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\BillingRequest\WithAction $billing_request_with_actions;
 

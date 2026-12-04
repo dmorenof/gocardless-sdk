@@ -20,7 +20,7 @@ namespace GoCardlessSDK\DTOs\OutboundPayment;
  *
  * <p class="notice">Outbound Payment Imports are capped at 1000 entries. If you expect to exceed this limit, please create multiple smaller imports.</p>
  */
-final class Import extends \Dmorenof\SdkRuntime\DTO
+final class Import extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

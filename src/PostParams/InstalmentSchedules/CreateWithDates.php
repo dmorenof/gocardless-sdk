@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\InstalmentSchedules;
 
-final class CreateWithDates extends \Dmorenof\SdkRuntime\DTO
+final class CreateWithDates extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

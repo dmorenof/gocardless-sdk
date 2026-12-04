@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Payout\MultiResource;
 /**
  * PayoutMultiResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Payout\PaginationMeta $meta;
     public \GoCardlessSDK\Collections\Event\Linked\PayoutsCollection $payouts;
@@ -16,7 +16,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'meta' => $value instanceof \stdClass ? $this->meta = new \GoCardlessSDK\DTOs\Payout\PaginationMeta($value) : parent::assignMember($name, $value),
-            'payouts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->payouts = new \GoCardlessSDK\Collections\Event\Linked\PayoutsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \GoCardlessSDK\DTOs\Payout::class)) : parent::assignMember($name, $value),
+            'payouts' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->payouts = new \GoCardlessSDK\Collections\Event\Linked\PayoutsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \GoCardlessSDK\DTOs\Payout::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

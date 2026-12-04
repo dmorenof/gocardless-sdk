@@ -11,7 +11,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * See [Billing Requests: Overview](https://docs.gocardless.com/docs/collect-payments/setting-up-mandates) for how-to's, explanations and tutorials. <p class="notice"><strong>Important</strong>: All properties associated with `subscription_request` and `instalment_schedule_request` are only supported for ACH and PAD schemes.</p>
  */
-final class BillingRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillingRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

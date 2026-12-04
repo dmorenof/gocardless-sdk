@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\BillingRequest;
 
-final class OneOfWithActionNullableBankAuthorisation extends \Dmorenof\SdkRuntime\OneOf
+final class OneOfWithActionNullableBankAuthorisation extends \SDKGenerator\Runtime\OneOf
 {
     protected const array TYPES = [\GoCardlessSDK\DTOs\Bank\Authorisation::class, 'null'];
     protected const array SELECTOR = [

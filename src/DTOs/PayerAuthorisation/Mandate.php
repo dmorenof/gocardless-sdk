@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\PayerAuthorisation;
  *
  * All details required for the creation of a [Mandate](https://docs.gocardless.com/docs/api-reference/mandate).
  */
-final class Mandate extends \Dmorenof\SdkRuntime\DTO
+final class Mandate extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Customer\Metadata $metadata;
     /**

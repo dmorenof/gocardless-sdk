@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Responses\BillingRequests\ByBillingRequestId\Institutions;
 
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\Collections\BillingRequests\ByBillingRequestId\Institutions\Get\InstitutionsInstitutionsCollection $institutions;
     public \GoCardlessSDK\DTOs\Institution\PaginationMeta $meta;

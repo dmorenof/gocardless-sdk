@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\Branding;
 
-final class PayerThemes extends \Dmorenof\SdkRuntime\DTO
+final class PayerThemes extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

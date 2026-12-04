@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Payments\Post;
 
-final class PaymentsPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

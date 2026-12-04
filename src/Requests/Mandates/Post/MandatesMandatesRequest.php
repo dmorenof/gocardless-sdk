@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Mandates\Post;
 
-final class MandatesMandatesRequest extends \Dmorenof\SdkRuntime\DTO
+final class MandatesMandatesRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'links',

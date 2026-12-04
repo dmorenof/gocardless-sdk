@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Bank\AccountHolderVerificationSingleResource;
 /**
  * BankAccountHolderVerificationSingleResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Bank\AccountHolderVerification $bank_account_holder_verifications;
 

@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\Resources;
 /**
  * Embedded mandate, only once the mandate request has been fulfilled
  */
-final class MandateDTO extends \Dmorenof\SdkRuntime\DTO
+final class MandateDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier, beginning with "MD". Note that this prefix may not apply to mandates created before 2016.

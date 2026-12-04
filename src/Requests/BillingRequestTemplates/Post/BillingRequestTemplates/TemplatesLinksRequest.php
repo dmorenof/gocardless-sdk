@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequestTemplates\Post\BillingRequestTemplates;
 
-final class TemplatesLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class TemplatesLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the associated [creditor](https://docs.gocardless.com/docs/api-reference/creditor). Only required if your account manages multiple creditors.

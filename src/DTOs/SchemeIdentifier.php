@@ -10,7 +10,7 @@ namespace GoCardlessSDK\DTOs;
  * This represents a scheme identifier (e.g. a SUN in Bacs or a CID in SEPA). Scheme identifiers are used to specify the beneficiary name that appears on customers' bank statements.
  *
  */
-final class SchemeIdentifier extends \Dmorenof\SdkRuntime\DTO
+final class SchemeIdentifier extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address_line1',

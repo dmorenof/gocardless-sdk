@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\OutboundPayment\Stats\Response;
 
-final class OutboundPaymentsDTO extends \Dmorenof\SdkRuntime\DTO
+final class OutboundPaymentsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The amount sum of outbound payments with status `executing`.

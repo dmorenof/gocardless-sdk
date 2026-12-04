@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\InstalmentSchedule\SingleResource;
 /**
  * InstalmentScheduleSingleResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\InstalmentSchedule $instalment_schedules;
 

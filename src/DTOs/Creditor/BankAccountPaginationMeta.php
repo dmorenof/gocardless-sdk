@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Creditor;
  *
  * Cursor pagination information
  */
-final class BankAccountPaginationMeta extends \Dmorenof\SdkRuntime\DTO
+final class BankAccountPaginationMeta extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cursors',

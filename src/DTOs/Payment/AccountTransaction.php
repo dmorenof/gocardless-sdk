@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Payment;
  *
  * Payment account transactions represent movements of funds on a given payment account. The payment account is provisioned by GoCardless and is used to fund [outbound payments](https://docs.gocardless.com/docs/api-reference/outbound-payment).
  */
-final class AccountTransaction extends \Dmorenof\SdkRuntime\DTO
+final class AccountTransaction extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

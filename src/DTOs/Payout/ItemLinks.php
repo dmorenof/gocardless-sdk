@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Payout;
 /**
  * PayoutItemLinks
  */
-final class ItemLinks extends \Dmorenof\SdkRuntime\DTO
+final class ItemLinks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier, beginning with "MD". Note that this prefix may not apply to mandates created before 2016. Present only for the items of type `payment_refunded`, `refund` and `refund_funds_returned`.

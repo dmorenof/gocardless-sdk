@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequestFlows\Post;
 
-final class BillingFlowsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillingFlowsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'links',

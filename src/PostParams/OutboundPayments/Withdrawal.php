@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\OutboundPayments;
 
-final class Withdrawal extends \Dmorenof\SdkRuntime\DTO
+final class Withdrawal extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

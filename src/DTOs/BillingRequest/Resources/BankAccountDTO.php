@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\Resources;
 /**
  * Embedded customer bank account, only if a bank account is linked
  */
-final class BankAccountDTO extends \Dmorenof\SdkRuntime\DTO
+final class BankAccountDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Name of the account holder, as known by the bank. The full name provided when the customer is created is stored and is available via the API, but is transliterated, upcased, and truncated to 18 characters in bank submissions. This field is required unless the request includes a [customer bank account token](https://docs.gocardless.com/docs/collect-payments/integration-types/javascript-drop-in-flow).

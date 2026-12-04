@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequests\CreateWithActions\Post;
 
-final class WithActionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class WithActionsRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Action payloads

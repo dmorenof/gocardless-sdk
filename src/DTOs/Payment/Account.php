@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Payment;
  *
  * Access the details of bank accounts provided for you by GoCardless that are used to fund [Outbound Payments](https://docs.gocardless.com/docs/api-reference/outbound-payment).
  */
-final class Account extends \Dmorenof\SdkRuntime\DTO
+final class Account extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

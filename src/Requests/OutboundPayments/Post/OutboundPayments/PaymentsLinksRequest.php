@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\OutboundPayments\Post\OutboundPayments;
 
-final class PaymentsLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'recipient_bank_account',

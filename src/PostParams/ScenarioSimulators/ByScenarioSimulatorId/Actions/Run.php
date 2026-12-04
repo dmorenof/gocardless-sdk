@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\ScenarioSimulators\ByScenarioSimulatorId\Actions;
 
-final class Run extends \Dmorenof\SdkRuntime\DTO
+final class Run extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\MultiResource;
 /**
  * BillingRequestMultiResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\Collections\BillingRequest\MultiResource\Response\BillingRequestsCollection $billing_requests;
     public \GoCardlessSDK\DTOs\BillingRequest\PaginationMeta $meta;

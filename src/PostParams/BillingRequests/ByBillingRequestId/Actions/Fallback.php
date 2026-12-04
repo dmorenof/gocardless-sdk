@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\BillingRequests\ByBillingRequestId\Actions;
 
-final class Fallback extends \Dmorenof\SdkRuntime\DTO
+final class Fallback extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

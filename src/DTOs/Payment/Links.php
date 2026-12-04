@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Payment;
 /**
  * PaymentLinks
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of [creditor](https://docs.gocardless.com/docs/api-reference/creditor) to which the collected payment will be sent.

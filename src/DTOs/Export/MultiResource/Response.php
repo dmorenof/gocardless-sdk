@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Export\MultiResource;
 /**
  * ExportMultiResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\Collections\Export\MultiResource\Response\ExportsCollection $exports;
     public \GoCardlessSDK\DTOs\Export\PaginationMeta $meta;

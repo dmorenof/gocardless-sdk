@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * Custom colour themes for payment pages and customer notifications.
  */
-final class PayerTheme extends \Dmorenof\SdkRuntime\DTO
+final class PayerTheme extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

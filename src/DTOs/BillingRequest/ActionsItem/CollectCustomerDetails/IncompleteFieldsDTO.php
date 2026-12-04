@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\BillingRequest\ActionsItem\CollectCustomerDetails;
 
-final class IncompleteFieldsDTO extends \Dmorenof\SdkRuntime\DTO
+final class IncompleteFieldsDTO extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\Collections\StringCollection $customer;
     public \GoCardlessSDK\Collections\StringCollection $customer_billing_detail;

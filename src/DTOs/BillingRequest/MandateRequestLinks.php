@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
 /**
  * BillingRequestMandateRequestLinks
  */
-final class MandateRequestLinks extends \Dmorenof\SdkRuntime\DTO
+final class MandateRequestLinks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * (Optional) ID of the [mandate](https://docs.gocardless.com/docs/api-reference/mandate) that was created from this mandate request. this mandate request.

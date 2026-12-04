@@ -43,7 +43,7 @@ namespace GoCardlessSDK\DTOs;
  *   The API is designed to be flexible and allows you to collect information in multiple steps without storing any sensitive data in the browser or in your servers.
  * </p>
  */
-final class PayerAuthorisation extends \Dmorenof\SdkRuntime\DTO
+final class PayerAuthorisation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bank_account',
@@ -85,7 +85,7 @@ final class PayerAuthorisation extends \Dmorenof\SdkRuntime\DTO
             'created_at' => $value === null || is_string($value) ? $this->created_at = $value : parent::assignMember($name, $value),
             'customer' => $value instanceof \stdClass ? $this->customer = new \GoCardlessSDK\DTOs\PayerAuthorisation\Customer($value) : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
-            'incomplete_fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->incomplete_fields = new \GoCardlessSDK\Collections\PayerAuthorisation\IncompleteFieldsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \GoCardlessSDK\DTOs\PayerAuthorisation\IncompleteField::class)) : parent::assignMember($name, $value),
+            'incomplete_fields' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->incomplete_fields = new \GoCardlessSDK\Collections\PayerAuthorisation\IncompleteFieldsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \GoCardlessSDK\DTOs\PayerAuthorisation\IncompleteField::class)) : parent::assignMember($name, $value),
             'links' => $value instanceof \stdClass ? $this->links = new \GoCardlessSDK\DTOs\PayerAuthorisation\Links($value) : parent::assignMember($name, $value),
             'mandate' => $value instanceof \stdClass ? $this->mandate = new \GoCardlessSDK\DTOs\PayerAuthorisation\Mandate($value) : parent::assignMember($name, $value),
             'status' => is_string($value) ? $this->status = \GoCardlessSDK\Enums\PayerAuthorisation\Status::from($value) : parent::assignMember($name, $value),

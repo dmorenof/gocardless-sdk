@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\OutboundPayment\ImportEntryValidationErrors;
 /**
  * Validation errors for the outbound payment fields.
  */
-final class OutboundPaymentDTO extends \Dmorenof\SdkRuntime\DTO
+final class OutboundPaymentDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Errors related to the amount field.

@@ -19,7 +19,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
  * a Billing Request cannot be shared among multiple users because it is intended
  * for single-use and is designed to cater to the unique needs of individual customers.
  */
-final class Template extends \Dmorenof\SdkRuntime\DTO
+final class Template extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'authorisation_url',

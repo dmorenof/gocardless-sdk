@@ -15,7 +15,7 @@ namespace GoCardlessSDK\DTOs\Bank;
  * (see Billing Request Flows) to ensure we meet regulatory requirements for
  * checkout flows.
  */
-final class Authorisation extends \Dmorenof\SdkRuntime\DTO
+final class Authorisation extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

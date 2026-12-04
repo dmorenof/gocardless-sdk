@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\BillingRequest\MandateRequestConstraints;
 
-final class PeriodicLimitsDTO extends \Dmorenof\SdkRuntime\DTO
+final class PeriodicLimitsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The alignment of the period. Defaults to `creation_date` if not specified.

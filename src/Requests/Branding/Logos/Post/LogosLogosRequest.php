@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Branding\Logos\Post;
 
-final class LogosLogosRequest extends \Dmorenof\SdkRuntime\DTO
+final class LogosLogosRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'image',

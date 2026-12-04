@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * Logos are image uploads that, when associated with a creditor, are shown on the [billing request flow](https://docs.gocardless.com/docs/api-reference/billing-request-flow) payment pages.
  */
-final class Logo extends \Dmorenof\SdkRuntime\DTO
+final class Logo extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

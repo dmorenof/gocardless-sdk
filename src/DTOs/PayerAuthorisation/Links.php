@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\PayerAuthorisation;
  *
  * IDs of the created resources. Available after the Payer Authorisation is completed.
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique identifier, beginning with "BA".

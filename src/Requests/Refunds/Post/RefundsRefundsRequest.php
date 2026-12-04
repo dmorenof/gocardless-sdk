@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Refunds\Post;
 
-final class RefundsRefundsRequest extends \Dmorenof\SdkRuntime\DTO
+final class RefundsRefundsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

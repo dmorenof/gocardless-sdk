@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequests\Post\BillingRequests;
 
-final class InstalmentScheduleRequest extends \Dmorenof\SdkRuntime\DTO
+final class InstalmentScheduleRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

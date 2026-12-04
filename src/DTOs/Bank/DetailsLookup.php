@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Bank;
  *
  * Look up the name and reachability of a bank account.
  */
-final class DetailsLookup extends \Dmorenof\SdkRuntime\DTO
+final class DetailsLookup extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'available_debit_schemes',

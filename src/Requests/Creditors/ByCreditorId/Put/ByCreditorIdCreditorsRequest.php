@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Creditors\ByCreditorId\Put;
 
-final class ByCreditorIdCreditorsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByCreditorIdCreditorsRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The first line of the creditor's address.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Subscriptions\BySubscriptionId\Actions\Cancel\Post;
 
-final class CancelSubscriptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CancelSubscriptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Customer\Metadata $metadata;
 }

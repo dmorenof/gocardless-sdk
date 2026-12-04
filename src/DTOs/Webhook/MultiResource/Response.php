@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Webhook\MultiResource;
 /**
  * WebhookMultiResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Webhook\PaginationMeta $meta;
     public \GoCardlessSDK\Collections\Webhook\MultiResource\Response\WebhooksCollection $webhooks;
@@ -16,7 +16,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'meta' => $value instanceof \stdClass ? $this->meta = new \GoCardlessSDK\DTOs\Webhook\PaginationMeta($value) : parent::assignMember($name, $value),
-            'webhooks' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->webhooks = new \GoCardlessSDK\Collections\Webhook\MultiResource\Response\WebhooksCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \GoCardlessSDK\DTOs\Webhook::class)) : parent::assignMember($name, $value),
+            'webhooks' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->webhooks = new \GoCardlessSDK\Collections\Webhook\MultiResource\Response\WebhooksCollection(\SDKGenerator\Runtime\Hydrator::models($value, \GoCardlessSDK\DTOs\Webhook::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

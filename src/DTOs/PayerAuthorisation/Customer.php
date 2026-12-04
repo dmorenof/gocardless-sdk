@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\PayerAuthorisation;
  *
  * All details required for the creation of a [Customer](https://docs.gocardless.com/docs/api-reference/customer).
  */
-final class Customer extends \Dmorenof\SdkRuntime\DTO
+final class Customer extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'address_line1' => [

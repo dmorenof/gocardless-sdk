@@ -11,7 +11,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
  *
  * See [Billing Requests: Overview](https://docs.gocardless.com/docs/collect-payments/setting-up-mandates) for how-to's, explanations and tutorials.
  */
-final class WithAction extends \Dmorenof\SdkRuntime\DTO
+final class WithAction extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billing_requests',

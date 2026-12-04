@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequests\CreateWithActions\Post\BillingRequestWithActions;
 
-final class ActionsMandateRequest extends \Dmorenof\SdkRuntime\DTO
+final class ActionsMandateRequest extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\Enums\BillingRequest\AuthorisationSource $authorisation_source;
     public \GoCardlessSDK\DTOs\BillingRequest\MandateRequestConstraints $constraints;

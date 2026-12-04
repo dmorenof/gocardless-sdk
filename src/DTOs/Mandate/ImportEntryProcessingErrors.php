@@ -9,6 +9,6 @@ namespace GoCardlessSDK\DTOs\Mandate;
  *
  * Per-resource processing errors
  */
-final class ImportEntryProcessingErrors extends \Dmorenof\SdkRuntime\DTO
+final class ImportEntryProcessingErrors extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\GetParams\MandateImports;
 
-final class ByMandateImportId extends \Dmorenof\SdkRuntime\DTO
+final class ByMandateImportId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

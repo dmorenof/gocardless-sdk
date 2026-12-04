@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Blocks\Post;
 
-final class BlocksBlocksRequest extends \Dmorenof\SdkRuntime\DTO
+final class BlocksBlocksRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Shows if the block is active or disabled. Only active blocks will be used when deciding

@@ -19,7 +19,7 @@ namespace GoCardlessSDK\DTOs;
  * Customers will receive a single notification about the complete schedule of collection.
  *
  */
-final class InstalmentSchedule extends \Dmorenof\SdkRuntime\DTO
+final class InstalmentSchedule extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

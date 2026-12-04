@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
 /**
  * BillingRequestSubscriptionRequestLinks
  */
-final class SubscriptionRequestLinks extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionRequestLinks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * (Optional) ID of the [subscription](https://docs.gocardless.com/docs/api-reference/subscription) that was created from this subscription request.

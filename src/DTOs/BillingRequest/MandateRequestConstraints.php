@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
  *
  * Constraints that will apply to the mandate_request. (Optional) Specifically required for PayTo and VRP.
  */
-final class MandateRequestConstraints extends \Dmorenof\SdkRuntime\DTO
+final class MandateRequestConstraints extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The latest date at which payments can be taken, must occur after start_date if present

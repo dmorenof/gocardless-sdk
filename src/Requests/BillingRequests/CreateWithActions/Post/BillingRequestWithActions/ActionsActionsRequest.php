@@ -7,7 +7,7 @@ namespace GoCardlessSDK\Requests\BillingRequests\CreateWithActions\Post\BillingR
 /**
  * Action payloads
  */
-final class ActionsActionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ActionsActionsRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * URL for an oauth flow that will allow the user to authorise the payment

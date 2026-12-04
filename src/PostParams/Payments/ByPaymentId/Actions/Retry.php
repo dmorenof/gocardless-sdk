@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\Payments\ByPaymentId\Actions;
 
-final class Retry extends \Dmorenof\SdkRuntime\DTO
+final class Retry extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

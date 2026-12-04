@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\TransferredMandate;
 /**
  * TransferredMandateLinks
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The ID of the updated [customer_bank_account](https://docs.gocardless.com/docs/api-reference/customer-bank-account)

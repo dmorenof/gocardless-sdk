@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Event;
 /**
  * EventDetails
  */
-final class Details extends \Dmorenof\SdkRuntime\DTO
+final class Details extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When we send a creditor `new_payout_currency_added` webhook, we also send the bank account id of the new account

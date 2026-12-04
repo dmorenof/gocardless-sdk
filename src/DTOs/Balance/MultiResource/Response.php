@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Balance\MultiResource;
 /**
  * BalanceMultiResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\Collections\Balance\MultiResource\Response\BalancesCollection $balances;
     public \GoCardlessSDK\DTOs\Balance\PaginationMeta $meta;

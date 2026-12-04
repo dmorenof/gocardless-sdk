@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Subscriptions\BySubscriptionId\Put;
 
-final class BySubscriptionIdSubscriptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BySubscriptionIdSubscriptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Subscription\AnyOfAmountStringable $amount;
     public \GoCardlessSDK\DTOs\Subscription\OneOfAppFeeStringable $app_fee;

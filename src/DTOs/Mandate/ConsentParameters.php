@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Mandate;
  *
  * (Optional) Payto and VRP Scheme specific information
  */
-final class ConsentParameters extends \Dmorenof\SdkRuntime\DTO
+final class ConsentParameters extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The currency for the consent parameters

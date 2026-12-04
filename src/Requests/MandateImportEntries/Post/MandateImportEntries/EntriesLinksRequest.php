@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\MandateImportEntries\Post\MandateImportEntries;
 
-final class EntriesLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class EntriesLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'mandate_import',
