@@ -372,10 +372,11 @@
       "bank_authorisation_authorisation_type": {
         "type": "string",
         "title": "BankAuthorisationAuthorisationType",
-        "description": "Type of authorisation, can be either 'mandate' or 'payment'.",
+        "description": "Type of authorisation, can be 'mandate', 'payment' or 'ais'.",
         "enum": [
           "mandate",
-          "payment"
+          "payment",
+          "ais"
         ]
       },
       "bank_authorisation_redirect_uri": {
@@ -526,7 +527,7 @@
         "type": "string",
         "nullable": true,
         "title": "BankDetailsLookupAccountHolderName",
-        "description": "The account holder name associated with the account number (if available). If provided and the country code is GB, a payer name verification will be performed.",
+        "description": "The account holder name associated with the account number (if available). If provided for a UK or Eurozone bank account, Payer Name Verification is performed.",
         "example": "John Smith"
       },
       "bank_details_lookup_bic": {
@@ -548,7 +549,7 @@
         "type": "string",
         "nullable": true,
         "title": "BankDetailsLookupPayerNameVerificationResult",
-        "description": "The result of the payer name verification check performed during the lookup. `null` if no check was performed.\n\n- `full`: The name provided matches the name held by the bank.\n- `close`: The name provided is a close but not exact match to the name held by the bank.\n- `cannot_perform_verification`: A verification was attempted but could not be completed. This can happen for a number of reasons, including the account holder's bank not participating in the verification scheme, the account not being eligible for verification (e.g. the account holder has opted out), or the bank details not being resolvable, among others.\n- `null`: Verification was not triggered. Either PNV is not supported for the scheme, or PNV feature is disabled for your organisation.",
+        "description": "The result of the payer name verification check performed during the lookup. `null` if no check was performed.\n\n- `full`: The name provided matches the name held by the bank.\n- `close`: The name provided is a close but not exact match to the name held by the bank.\n- `cannot_perform_verification`: A verification was attempted but could not be completed. This can happen for a number of reasons, including the account holder's bank not participating in the verification scheme, the account not being eligible for verification (e.g. the account holder has opted out), or the bank details not being resolvable, among others.\n- `null`: No check was performed, because the scheme does not support Payer Name Verification or no account holder name was provided.",
         "example": "full",
         "enum": [
           "full",
@@ -1438,7 +1439,8 @@
                     "open_banking_gateway_pis",
                     "open_banking_gateway_ais",
                     "bankid_ais",
-                    "bank_pay_recurring"
+                    "bank_pay_recurring",
+                    "ais"
                   ]
                 },
                 "authorisation_type": {
@@ -1446,7 +1448,8 @@
                   "description": "What type of bank authorisations are supported on this billing request",
                   "enum": [
                     "payment",
-                    "mandate"
+                    "mandate",
+                    "ais"
                   ]
                 }
               }
@@ -11492,7 +11495,7 @@
       "post": {
         "operationId": "create_bank_details_lookup",
         "summary": "Perform a bank details lookup",
-        "description": "Performs a bank details lookup. As part of the lookup, a modulus check and\nreachability check are performed.\n\nFor UK or Eurozone-based bank accounts, where an account holder name is provided\n(and an account number, a sort code or an IBAN are already present), we verify that\nthe account holder name and bank account number match the details held by the relevant bank.\nIf there is no match, the endpoint will return a 422 - validation error on account_holder_name:\n\"Account holder name does not match bank account details provided\".\n\nIf your request returns an [error](https://docs.gocardless.com/docs/api-reference/responses-and-errors) or the `available_debit_schemes`\nattribute is an empty array, you will not be able to collect payments from the\nspecified bank account. GoCardless may be able to collect payments from an account\neven if no `bic` is returned.\n\nBank account details may be supplied using [local details](https://docs.gocardless.com/docs/api-reference/local-bank-details) or an IBAN.\n\n_ACH scheme_ For compliance reasons, an extra validation step is done using\na third-party provider to make sure the customer's bank account can accept\nDirect Debit. If a bank account is discovered to be closed or invalid, the\ncustomer is requested to adjust the account number/routing number and\nsucceed in this check to continue with the flow.\n\n_Note:_ Usage of this endpoint is monitored. If your organisation relies on GoCardless for\nmodulus or reachability checking but not for payment collection, please get in touch.",
+        "description": "Performs a bank details lookup. As part of the lookup, a modulus check and\nreachability check are performed.\n\nFor UK (Bacs) and Eurozone (SEPA) bank accounts, where an account holder name is provided\n(and an account number, a sort code or an IBAN are already present), we run Payer Name Verification\nto check that the account holder name matches the bank account details held by the relevant bank.\nIf there is no match, the endpoint will return a 422 - validation error on account_holder_name:\n\"Account holder name does not match bank account details provided\".\n\nOtherwise, the result is returned in `payer_name_verification_result`:\n\n- `full`: the name matches the name held by the bank.\n- `close`: the name is a close but not exact match. Whether a name counts as close is decided by the payer's bank, so it can vary from bank to bank.\n- `cannot_perform_verification`: the check was attempted but could not be completed, for example because the bank does not support it or did not respond in time.\n- `null`: no check was performed, because the scheme does not support Payer Name Verification or no account holder name was provided.\n\n_Sandbox:_ Payer Name Verification is simulated in sandbox rather than run against the bank. To trigger each result, use the test bank details from the [testing instructions](https://docs.gocardless.com/docs/developer-resources/scenario-simulators#payer-name-verification) and set `account_holder_name` to `full match`, `close match`, `no match` or `cannot perform verification` (not case sensitive). With any other name, no check is performed.\n\nIf your request returns an [error](https://docs.gocardless.com/docs/api-reference/responses-and-errors) or the `available_debit_schemes`\nattribute is an empty array, you will not be able to collect payments from the\nspecified bank account. GoCardless may be able to collect payments from an account\neven if no `bic` is returned.\n\nBank account details may be supplied using [local details](https://docs.gocardless.com/docs/api-reference/local-bank-details) or an IBAN.\n\n_ACH scheme_ For compliance reasons, an extra validation step is done using\na third-party provider to make sure the customer's bank account can accept\nDirect Debit. If a bank account is discovered to be closed or invalid, the\ncustomer is requested to adjust the account number/routing number and\nsucceed in this check to continue with the flow.\n\n_Note:_ Usage of this endpoint is monitored. If your organisation relies on GoCardless for\nmodulus or reachability checking but not for payment collection, please get in touch.",
         "tags": [
           "Bank Details Lookup"
         ],
@@ -11677,7 +11680,7 @@
           {
             "lang": "HTTP",
             "label": "HTTP",
-            "source": "POST https://api.gocardless.com/bank_details_lookups HTTP/1.1\nContent-Type: application/json\n{\n  \"bank_details_lookups\": {\n    \"account_number\": \"55779911\",\n    \"branch_code\": \"200000\",\n    \"country_code\": \"GB\"\n  }\n}\n\nHTTP/1.1 200 OK\nContent-Type: application/json\n{\n  \"bank_details_lookups\": {\n    \"available_debit_schemes\": [\"bacs\"],\n    \"bank_name\": \"BARCLAYS BANK PLC\",\n    \"bic\": \"BARCGB22XXX\",\n    \"payer_name_verification_result\": null\n  }\n}"
+            "source": "POST https://api.gocardless.com/bank_details_lookups HTTP/1.1\nContent-Type: application/json\n{\n  \"bank_details_lookups\": {\n    \"account_holder_name\": \"Frank Osborne\",\n    \"iban\": \"FR1420041010050500013M02606\",\n    \"country_code\": \"FR\"\n  }\n}\n\nHTTP/1.1 200 OK\nContent-Type: application/json\n{\n  \"bank_details_lookups\": {\n    \"available_debit_schemes\": [\"sepa_core\"],\n    \"bank_name\": \"LA BANQUE POSTALE\",\n    \"bic\": \"PSSTFRPPLIL\",\n    \"payer_name_verification_result\": \"full\"\n  }\n}"
           }
         ]
       }
@@ -12536,7 +12539,7 @@
       "post": {
         "operationId": "collect_bank_account_billing_request",
         "summary": "Collect bank account details",
-        "description": "If the billing request has a pending\n<code>collect_bank_account</code> action, this endpoint can be\nused to collect the details in order to complete it.\n\nThe endpoint takes the same payload as Customer Bank Accounts, but check\nthe bank account is valid for the billing request scheme before creating\nand attaching it.\n\nIf the scheme is PayTo and the pay_id is available, this can be included in the payload along with the\ncountry_code.\n\n_ACH scheme_ For compliance reasons, an extra validation step is done using\na third-party provider to make sure the customer's bank account can accept\nDirect Debit. If a bank account is discovered to be closed or invalid, the\ncustomer is requested to adjust the account number/routing number and\nsucceed in this check to continue with the flow.\n\n_BACS and SEPA schemes_ [Payer Name Verification](https://hub.gocardless.com/s/article/Introduction-to-Payer-Name-Verification?language=en_GB)\nis enabled by default for UK and Eurozone based bank accounts, meaning we verify the account holder name and bank account number/IBAN match\nthe details held by the relevant bank. If there is no match, the endpoint will return a 422 - validation error on account_holder_name:\n\"Account holder name does not match bank account details provided\". Testing instructions are [here](https://docs.gocardless.com/docs/developer-resources/scenario-simulators#payer-name-verification)",
+        "description": "If the billing request has a pending\n<code>collect_bank_account</code> action, this endpoint can be\nused to collect the details in order to complete it.\n\nThe endpoint takes the same payload as Customer Bank Accounts, but check\nthe bank account is valid for the billing request scheme before creating\nand attaching it.\n\nIf the scheme is PayTo and the pay_id is available, this can be included in the payload along with the\ncountry_code.\n\n_ACH scheme_ For compliance reasons, an extra validation step is done using\na third-party provider to make sure the customer's bank account can accept\nDirect Debit. If a bank account is discovered to be closed or invalid, the\ncustomer is requested to adjust the account number/routing number and\nsucceed in this check to continue with the flow.\n\n_BACS and SEPA schemes_ [Payer Name Verification](https://hub.gocardless.com/s/article/Introduction-to-Payer-Name-Verification?language=en_GB)\nchecks that the account holder name matches the bank account number/IBAN held by the relevant bank.\n\n- Bacs (UK): enabled by default. To opt out, contact support or your account manager.\n- SEPA (Eurozone): not enabled by default. To turn it on, contact support or your account manager. Until then, the check runs in the background and never affects the request.\n\nIf there is no match, the endpoint will return a 422 - validation error on account_holder_name:\n\"Account holder name does not match bank account details provided\". A close match, or a check that cannot be completed, does not block the request. Whether a name counts as a close match is decided by the payer's bank, so it can vary from bank to bank.\n\nWhere a check was performed during the request, the result is returned in `payer_name_verification_result` on `resources.customer_bank_account`, as `full`, `close` or `cannot_perform_verification`. The field is omitted if no check was performed.\n\n_Sandbox:_ Payer Name Verification is simulated in sandbox rather than run against the bank. To trigger each result, use the test bank details from the [testing instructions](https://docs.gocardless.com/docs/developer-resources/scenario-simulators#payer-name-verification) and set `account_holder_name` to `full match`, `close match`, `no match` or `cannot perform verification` (not case sensitive). With any other name, no check is performed.",
         "tags": [
           "Billing Request"
         ],
@@ -19889,6 +19892,168 @@
             "source": "DELETE https://api.gocardless.com/customers/CU123 HTTP/1.1\n\nHTTP/1.1 204 No Content\n\nDELETE https://api.gocardless.com/customers/CU123 HTTP/1.1\n\nHTTP/1.1 410 Gone\nContent-Type: application/json\n{\n  \"error\": {\n    \"documentation_url\": \"https://docs.gocardless.com/docs/api-reference/responses-and-errors#customer_data_removed\",\n    \"message\": \"This customer data has been removed\",\n    \"type\": \"invalid_api_usage\",\n    \"errors\": [\n      {\n        \"reason\": \"customer_removed\",\n        \"message\": \"This customer data has been removed\"\n      }\n    ],\n    \"code\": 410,\n    \"request_id\": \"deadbeef-0000-4000-0000-444400004444\"\n  }\n}"
           }
         ]
+      }
+    },
+    "/customers/{customer_id}/date_of_birth": {
+      "post": {
+        "operationId": "date_of_birth_customer",
+        "summary": "Submit date of birth",
+        "description": "Submits the date of birth of a customer, in response to a `request_for_information_required`\nevent. Only available to organisations enabled for this by GoCardless, and only with an API key.\nReturns the customer. Submitting again when a date of birth is already held for the\ncustomer also returns 200 and changes nothing, so the event can be handled idempotently.\n\nThis fails with:\n\n- `date_of_birth_not_requested` if no date of birth has been requested for the customer, or\nthe organisation is not enabled.\n\n- `date_of_birth_request_closed` if the request has finished (answered, expired or cancelled).\n\n- `validation_failed` if the date is in the future or before 1900-01-01.\n\n- an `invalid_api_usage` error (422) on `date_of_birth` if the date is not a valid ISO 8601\ncalendar date (YYYY-MM-DD).\n\n- an `invalid_api_usage` error (400, invalid document structure) if the request contains any\nfield other than `date_of_birth`.",
+        "tags": [
+          "Customer"
+        ],
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/GoCardlessVersionHeader"
+          },
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "The customer id"
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/customer_single_resource_response"
+                }
+              }
+            },
+            "description": "Existing customer returned on an idempotent resubmission."
+          },
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/customer_single_resource_response"
+                }
+              }
+            },
+            "description": "Resource created successfully"
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "$ref": "#/components/schemas/error"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorised",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "$ref": "#/components/schemas/error"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "$ref": "#/components/schemas/error"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "$ref": "#/components/schemas/error"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "$ref": "#/components/schemas/error"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "customers": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "date_of_birth"
+                    ],
+                    "properties": {
+                      "date_of_birth": {
+                        "type": "string",
+                        "description": "Customer's date of birth, in ISO 8601 format (YYYY-MM-DD).",
+                        "example": "1985-03-14",
+                        "format": "date"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
       }
     },
     "/customer_bank_accounts": {

@@ -17,6 +17,7 @@ final class OneOfWithActionNullableBankAuthorisation extends \SDKGenerator\Runti
             ],
             'enum' => [
                 'authorisation_type' => [
+                    'ais',
                     'mandate',
                     'payment',
                 ],

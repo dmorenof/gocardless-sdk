@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Regenerate with sdk-generator 2.0.0 from the updated GoCardless OpenAPI document. Add typed customer date-of-birth submission and incorporate the latest payer-name verification documentation and bank-authorisation enum values.
+- The provider describes a 200 response on idempotent resubmission but declares only 201. Record the narrow local contract adjustment in NOTICE.md; synthetic transport tests exercise both success statuses and rejection of an undocumented 202.
+
 ## [0.3.0] — 2026-12-04
 
 **Breaking: the runtime namespace is now `SDKGenerator\Runtime`** (it was `Dmorenof\SdkRuntime`). Requires `sdk-generator/sdk-runtime` `^2.0.0`. The SDK's own namespace (`GoCardlessSDK\`) and its classes are unchanged, so code that only uses them keeps working. Code that names runtime classes directly (for example `ApiException`, `Security\SecurityCredentials` or `Transport\RetryPolicy`) changes `Dmorenof\SdkRuntime\` to `SDKGenerator\Runtime\`. No behavior change. Checked: sdk-generator 2.0.0 generates exactly this `src/` from `contract/`.
