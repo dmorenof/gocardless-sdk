@@ -7,7 +7,7 @@ namespace GoCardlessSDK\Requests\BankDetailsLookups\Post;
 final class DetailsLookupsRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
-     * The account holder name associated with the account number (if available). If provided and the country code is GB, a payer name verification will be performed.
+     * The account holder name associated with the account number (if available). If provided for a UK or Eurozone bank account, Payer Name Verification is performed.
      */
     public ?string $account_holder_name;
     /**

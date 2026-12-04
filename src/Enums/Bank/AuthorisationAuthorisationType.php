@@ -6,6 +6,7 @@ namespace GoCardlessSDK\Enums\Bank;
 
 enum AuthorisationAuthorisationType: string
 {
+    case Ais = 'ais';
     case Mandate = 'mandate';
     case Payment = 'payment';
 }
