@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\OutboundPayment;
 /**
  * OutboundPaymentImportEntryCounts
  */
-final class ImportEntryCounts extends \Dmorenof\SdkRuntime\DTO
+final class ImportEntryCounts extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Count of entries that encountered a terminal error during the outbound payment generation process.

@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\OutboundPayment;
 /**
  * OutboundPaymentImportLinks
  */
-final class ImportLinks extends \Dmorenof\SdkRuntime\DTO
+final class ImportLinks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the creditor who sends the outbound payments from the import.

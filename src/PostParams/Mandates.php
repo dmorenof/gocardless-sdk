@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams;
 
-final class Mandates extends \Dmorenof\SdkRuntime\DTO
+final class Mandates extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

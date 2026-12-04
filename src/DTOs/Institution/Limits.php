@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Institution;
  *
  * Defines individual limits for business and personal accounts.
  */
-final class Limits extends \Dmorenof\SdkRuntime\DTO
+final class Limits extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Daily limit details for this institution, in the lowest denomination for the currency (e.g. pence in GBP, cents in EUR). The 'limits' property is only available via an authenticated request with a generated access token

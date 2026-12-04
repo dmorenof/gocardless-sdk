@@ -20,7 +20,7 @@ namespace GoCardlessSDK\Requests\OutboundPaymentImports\Post\OutboundPaymentImpo
  * - `metadata`
  *
  */
-final class EntryItemsRequest extends \Dmorenof\SdkRuntime\DTO
+final class EntryItemsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Payment\AppFee;
 
-final class OneOfRequest extends \Dmorenof\SdkRuntime\OneOf
+final class OneOfRequest extends \SDKGenerator\Runtime\OneOf
 {
     protected const array TYPES = ['string', 'int'];
     protected const array SELECTOR = [

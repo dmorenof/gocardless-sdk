@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Payout\Item;
 
-final class TaxesDTO extends \Dmorenof\SdkRuntime\DTO
+final class TaxesDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The amount of tax applied to a fee in fractional currency; the lowest denomination for the currency (e.g. pence in GBP, cents in EUR), to one decimal place.

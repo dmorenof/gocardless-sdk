@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Export\MultiResource\Response;
 
-final class ExportsDTO extends \Dmorenof\SdkRuntime\DTO
+final class ExportsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Fixed [timestamp](https://docs.gocardless.com/docs/api-reference/data-conventions#dates-and-times), recording when this resource was created.

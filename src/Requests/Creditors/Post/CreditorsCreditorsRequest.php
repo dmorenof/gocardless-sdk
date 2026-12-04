@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Creditors\Post;
 
-final class CreditorsCreditorsRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreditorsCreditorsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country_code',

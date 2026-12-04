@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\RedirectFlows\ByRedirectFlowId\Actions;
 
-final class Complete extends \Dmorenof\SdkRuntime\DTO
+final class Complete extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

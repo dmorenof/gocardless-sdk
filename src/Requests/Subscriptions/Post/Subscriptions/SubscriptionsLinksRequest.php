@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Subscriptions\Post\Subscriptions;
 
-final class SubscriptionsLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionsLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'mandate',

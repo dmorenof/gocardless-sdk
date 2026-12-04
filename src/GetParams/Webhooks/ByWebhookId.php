@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\GetParams\Webhooks;
 
-final class ByWebhookId extends \Dmorenof\SdkRuntime\DTO
+final class ByWebhookId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

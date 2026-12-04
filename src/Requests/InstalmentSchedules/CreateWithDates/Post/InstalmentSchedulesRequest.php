@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\InstalmentSchedules\CreateWithDates\Post;
 
-final class InstalmentSchedulesRequest extends \Dmorenof\SdkRuntime\DTO
+final class InstalmentSchedulesRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'currency',

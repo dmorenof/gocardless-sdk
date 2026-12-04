@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Customer;
  *
  * Cursor pagination information
  */
-final class NotificationPaginationMeta extends \Dmorenof\SdkRuntime\DTO
+final class NotificationPaginationMeta extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cursors',

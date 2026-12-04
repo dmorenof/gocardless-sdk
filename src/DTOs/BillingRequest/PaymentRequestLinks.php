@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
 /**
  * BillingRequestPaymentRequestLinks
  */
-final class PaymentRequestLinks extends \Dmorenof\SdkRuntime\DTO
+final class PaymentRequestLinks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * (Optional) ID of the [payment](https://docs.gocardless.com/docs/api-reference/payment) that was created from this payment request.

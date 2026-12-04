@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Creditor\BankAccountSingleResource;
 /**
  * CreditorBankAccountSingleResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Creditor\BankAccount $creditor_bank_accounts;
 

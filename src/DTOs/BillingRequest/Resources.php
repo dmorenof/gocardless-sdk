@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
 /**
  * BillingRequestResources
  */
-final class Resources extends \Dmorenof\SdkRuntime\DTO
+final class Resources extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Embedded customer

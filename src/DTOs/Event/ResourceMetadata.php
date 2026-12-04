@@ -11,6 +11,6 @@ namespace GoCardlessSDK\DTOs\Event;
  * value of the `mandate[metadata]` field on the response you would receive from performing a GET request on a mandate.
  *
  */
-final class ResourceMetadata extends \Dmorenof\SdkRuntime\DTO
+final class ResourceMetadata extends \SDKGenerator\Runtime\DTO
 {
 }

@@ -8,7 +8,7 @@ use GoCardlessSDK\Configuration;
 use GoCardlessSDK\GoCardlessAPISDK;
 use GoCardlessSDK\GetParams\Payouts as PayoutsParams;
 use GoCardlessSDK\Payouts;
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 
 $configuration = new Configuration();
 $configuration->securityCredentials = new SecurityCredentials(['bearerAuth' => getenv('GOCARDLESS_ACCESS_TOKEN') ?: '']);

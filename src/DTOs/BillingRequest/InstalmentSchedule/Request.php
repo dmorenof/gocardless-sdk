@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\InstalmentSchedule;
  *
  * Request for an instalment schedule. Has to contain either `instalments_with_schedule` object or an array of `instalments_with_dates` objects
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Payment;
 /**
  * PaymentAccountLinks
  */
-final class AccountLinks extends \Dmorenof\SdkRuntime\DTO
+final class AccountLinks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the [creditor](https://docs.gocardless.com/docs/api-reference/creditor) that owns this bank account.

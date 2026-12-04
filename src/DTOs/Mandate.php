@@ -11,7 +11,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * GoCardless will notify you via a [webhook](https://docs.gocardless.com/docs/api-reference/webhooks) whenever the status of a mandate changes.
  */
-final class Mandate extends \Dmorenof\SdkRuntime\DTO
+final class Mandate extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

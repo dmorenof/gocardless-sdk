@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequestTemplates\Post;
 
-final class BillingTemplatesRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillingTemplatesRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'name' => [

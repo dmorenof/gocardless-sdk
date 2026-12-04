@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequests\CreateWithActions\Post\BillingRequestWithActions\Actions;
 
-final class PayerDetailsRequest extends \Dmorenof\SdkRuntime\DTO
+final class PayerDetailsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Customer\Metadata $metadata;
     /**

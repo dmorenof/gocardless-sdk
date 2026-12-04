@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\GetParams\BankAuthorisations;
 
-final class ByBankAuthorisationId extends \Dmorenof\SdkRuntime\DTO
+final class ByBankAuthorisationId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

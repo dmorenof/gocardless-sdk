@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
  *
  * Cursor pagination information
  */
-final class TemplatePaginationMeta extends \Dmorenof\SdkRuntime\DTO
+final class TemplatePaginationMeta extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'cursors',

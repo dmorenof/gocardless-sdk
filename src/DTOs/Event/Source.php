@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Event;
  *
  * Audit information about the source of the event.
  */
-final class Source extends \Dmorenof\SdkRuntime\DTO
+final class Source extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The name of the event's source.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\GetParams\SchemeIdentifiers;
 
-final class BySchemeIdentifierId extends \Dmorenof\SdkRuntime\DTO
+final class BySchemeIdentifierId extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

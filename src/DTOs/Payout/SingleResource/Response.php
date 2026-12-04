@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Payout\SingleResource;
 /**
  * PayoutSingleResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Payout $payouts;
 

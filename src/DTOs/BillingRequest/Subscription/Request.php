@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\Subscription;
  *
  * Request for a subscription
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Amount in the lowest denomination for the currency (e.g. pence in GBP, cents in EUR).

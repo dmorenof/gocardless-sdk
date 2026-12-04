@@ -11,7 +11,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * GoCardless will notify you via a [webhook](https://docs.gocardless.com/docs/api-reference/webhooks) whenever the state of a payment changes.
  */
-final class Payment extends \Dmorenof\SdkRuntime\DTO
+final class Payment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

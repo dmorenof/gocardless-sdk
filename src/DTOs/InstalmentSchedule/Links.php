@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\InstalmentSchedule;
  *
  * Links to associated objects
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customer',

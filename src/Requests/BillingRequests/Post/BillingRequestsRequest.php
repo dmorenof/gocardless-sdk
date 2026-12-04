@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequests\Post;
 
-final class BillingRequestsRequest extends \Dmorenof\SdkRuntime\DTO
+final class BillingRequestsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\Requests\BillingRequests\Post\BillingRequests\AccountInformationRequest $account_information_request;
     /**

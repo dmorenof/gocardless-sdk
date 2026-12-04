@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\MandateImportEntries\Post;
 
-final class ImportEntriesRequest extends \Dmorenof\SdkRuntime\DTO
+final class ImportEntriesRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'bank_account',

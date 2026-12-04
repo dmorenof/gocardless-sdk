@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Subscription;
 
-final class UpcomingPaymentsDTO extends \Dmorenof\SdkRuntime\DTO
+final class UpcomingPaymentsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The amount of this payment, in minor unit (e.g. pence in GBP, cents in EUR).

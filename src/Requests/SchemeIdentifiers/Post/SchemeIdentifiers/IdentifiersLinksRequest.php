@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\SchemeIdentifiers\Post\SchemeIdentifiers;
 
-final class IdentifiersLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class IdentifiersLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * <em>required</em> ID of the associated [creditor](https://docs.gocardless.com/docs/api-reference/creditor).

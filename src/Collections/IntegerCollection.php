@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Collections;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<int> */
-final class IntegerCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<int> */
+final class IntegerCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = 'integer';
 }

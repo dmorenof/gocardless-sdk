@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * File-based exports of data
  */
-final class Export extends \Dmorenof\SdkRuntime\DTO
+final class Export extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

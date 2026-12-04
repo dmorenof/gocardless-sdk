@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequests\Post\BillingRequests;
 
-final class RequestsMandateRequest extends \Dmorenof\SdkRuntime\DTO
+final class RequestsMandateRequest extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\Enums\BillingRequest\AuthorisationSource $authorisation_source;
     /**

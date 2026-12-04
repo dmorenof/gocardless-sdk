@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\RedirectFlow;
 /**
  * RedirectFlowLinks
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of [billing request](https://docs.gocardless.com/docs/api-reference/billing-request) that a redirect flow can create.<br />**Note**: The redirect flow will only create a billing request in the event the redirect flow is eligible to send the payer down this new and improved flow

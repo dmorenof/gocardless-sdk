@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
 /**
  * BillingRequestInstalmentScheduleRequestLinks
  */
-final class InstalmentScheduleRequestLinks extends \Dmorenof\SdkRuntime\DTO
+final class InstalmentScheduleRequestLinks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * (Optional) ID of the [instalment_schedule](https://docs.gocardless.com/docs/api-reference/instalment-schedule) that was created from this instalment schedule request.

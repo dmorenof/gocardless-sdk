@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
 /**
  * BillingRequestFlowLinks
  */
-final class FlowLinks extends \Dmorenof\SdkRuntime\DTO
+final class FlowLinks extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'billing_request',

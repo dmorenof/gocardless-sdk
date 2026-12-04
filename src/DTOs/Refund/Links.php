@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Refund;
 /**
  * RefundLinks
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the [mandate](https://docs.gocardless.com/docs/api-reference/mandate) against which the refund is being made.

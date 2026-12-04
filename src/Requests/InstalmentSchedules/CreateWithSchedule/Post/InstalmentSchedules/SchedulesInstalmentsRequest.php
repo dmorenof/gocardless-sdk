@@ -10,7 +10,7 @@ namespace GoCardlessSDK\Requests\InstalmentSchedules\CreateWithSchedule\Post\Ins
  * See [create (with schedule)](https://docs.gocardless.com/docs/api-reference/instalment-schedule#create-with-schedule)
  *
  */
-final class SchedulesInstalmentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SchedulesInstalmentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amounts',

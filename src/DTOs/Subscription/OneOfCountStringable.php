@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Subscription;
 
-final class OneOfCountStringable extends \Dmorenof\SdkRuntime\OneOf
+final class OneOfCountStringable extends \SDKGenerator\Runtime\OneOf
 {
     protected const array TYPES = ['string', 'int'];
     protected const array SELECTOR = [

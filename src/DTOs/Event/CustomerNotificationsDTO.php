@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Event;
 
-final class CustomerNotificationsDTO extends \Dmorenof\SdkRuntime\DTO
+final class CustomerNotificationsDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Time after which GoCardless will send the notification by email.

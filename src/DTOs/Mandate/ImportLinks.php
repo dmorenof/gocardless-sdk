@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\Mandate;
  *
  * Related resources
  */
-final class ImportLinks extends \Dmorenof\SdkRuntime\DTO
+final class ImportLinks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the associated creditor.

@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Bank;
 /**
  * BankAuthorisationLinks
  */
-final class AuthorisationLinks extends \Dmorenof\SdkRuntime\DTO
+final class AuthorisationLinks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the [billing request](https://docs.gocardless.com/docs/api-reference/billing-request) against which this authorisation was created.

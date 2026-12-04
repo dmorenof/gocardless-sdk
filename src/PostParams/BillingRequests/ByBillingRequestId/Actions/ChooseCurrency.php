@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\BillingRequests\ByBillingRequestId\Actions;
 
-final class ChooseCurrency extends \Dmorenof\SdkRuntime\DTO
+final class ChooseCurrency extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

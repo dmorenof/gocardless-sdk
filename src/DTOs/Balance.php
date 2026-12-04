@@ -11,7 +11,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * These balances will typically be 3-5 minutes old. The balance amounts likely won’t match what’s shown in the dashboard as the dashboard balances are updated much less frequently (once per day).
  */
-final class Balance extends \Dmorenof\SdkRuntime\DTO
+final class Balance extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

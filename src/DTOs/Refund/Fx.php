@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Refund;
 /**
  * RefundFx
  */
-final class Fx extends \Dmorenof\SdkRuntime\DTO
+final class Fx extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Estimated rate that will be used in the foreign exchange of the `amount` into the `fx_currency`.

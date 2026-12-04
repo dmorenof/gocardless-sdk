@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Creditor;
 
-final class SchemeIdentifiersDTO extends \Dmorenof\SdkRuntime\DTO
+final class SchemeIdentifiersDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The first line of the scheme identifier's support address.

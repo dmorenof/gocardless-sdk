@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Bank\AuthorisationSingleResource;
 /**
  * BankAuthorisationSingleResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Bank\Authorisation $bank_authorisations;
 

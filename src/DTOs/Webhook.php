@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * Basic description of a webhook
  */
-final class Webhook extends \Dmorenof\SdkRuntime\DTO
+final class Webhook extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

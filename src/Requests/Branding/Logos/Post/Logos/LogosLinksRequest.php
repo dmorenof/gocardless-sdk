@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Branding\Logos\Post\Logos;
 
-final class LogosLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class LogosLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the creditor the logo belongs to

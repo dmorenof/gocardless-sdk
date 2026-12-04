@@ -13,6 +13,6 @@ namespace GoCardlessSDK\DTOs\InstalmentSchedule;
  *
  * Example: [[{"field":"charge_date","message":"must be on or after mandate's next_possible_customer_charge_date"}]]
  */
-final class PaymentErrors extends \Dmorenof\SdkRuntime\DTO
+final class PaymentErrors extends \SDKGenerator\Runtime\DTO
 {
 }

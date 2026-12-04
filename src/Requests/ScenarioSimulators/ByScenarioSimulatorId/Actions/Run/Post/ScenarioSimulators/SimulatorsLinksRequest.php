@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\ScenarioSimulators\ByScenarioSimulatorId\Actions\Run\Post\ScenarioSimulators;
 
-final class SimulatorsLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class SimulatorsLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'resource',

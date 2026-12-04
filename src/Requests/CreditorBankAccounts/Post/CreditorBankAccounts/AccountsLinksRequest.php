@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\CreditorBankAccounts\Post\CreditorBankAccounts;
 
-final class AccountsLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class AccountsLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'creditor',

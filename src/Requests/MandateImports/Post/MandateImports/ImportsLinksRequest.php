@@ -7,7 +7,7 @@ namespace GoCardlessSDK\Requests\MandateImports\Post\MandateImports;
 /**
  * Related resources
  */
-final class ImportsLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class ImportsLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the associated creditor. Only required if your account manages multiple creditors.

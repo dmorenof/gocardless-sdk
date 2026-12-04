@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\PayerAuthorisation;
 /**
  * PayerAuthorisationIncompleteField
  */
-final class IncompleteField extends \Dmorenof\SdkRuntime\DTO
+final class IncompleteField extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The root resource.

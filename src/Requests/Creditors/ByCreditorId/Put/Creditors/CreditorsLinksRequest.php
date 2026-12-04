@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Creditors\ByCreditorId\Put\Creditors;
 
-final class CreditorsLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class CreditorsLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the [bank account](https://docs.gocardless.com/docs/api-reference/creditor-bank-account) which is set up to receive payouts in AUD.

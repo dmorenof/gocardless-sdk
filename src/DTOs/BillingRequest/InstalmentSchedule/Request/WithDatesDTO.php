@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\BillingRequest\InstalmentSchedule\Request;
 
-final class WithDatesDTO extends \Dmorenof\SdkRuntime\DTO
+final class WithDatesDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

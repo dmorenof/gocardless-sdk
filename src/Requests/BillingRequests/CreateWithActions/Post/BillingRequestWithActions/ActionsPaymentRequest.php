@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequests\CreateWithActions\Post\BillingRequestWithActions;
 
-final class ActionsPaymentRequest extends \Dmorenof\SdkRuntime\DTO
+final class ActionsPaymentRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'reference' => [

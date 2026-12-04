@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Events\Get\Query;
 
-final class CreatedAtDTO extends \Dmorenof\SdkRuntime\DTO
+final class CreatedAtDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Limit to records created after the specified date-time.

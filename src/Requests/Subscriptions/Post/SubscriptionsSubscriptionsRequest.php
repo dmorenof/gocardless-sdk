@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Subscriptions\Post;
 
-final class SubscriptionsSubscriptionsRequest extends \Dmorenof\SdkRuntime\DTO
+final class SubscriptionsSubscriptionsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Payment;
 /**
  * PaymentAccountTransactionLinks
  */
-final class AccountTransactionLinks extends \Dmorenof\SdkRuntime\DTO
+final class AccountTransactionLinks extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the [outbound_payment](https://docs.gocardless.com/docs/api-reference/outbound-payment) linked to the transaction

@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * Checks if the payer's current balance is sufficient to cover the amount the merchant wants to charge within the consent parameters defined on the mandate.
  */
-final class FundsAvailability extends \Dmorenof\SdkRuntime\DTO
+final class FundsAvailability extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

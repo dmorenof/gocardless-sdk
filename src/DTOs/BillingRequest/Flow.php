@@ -10,7 +10,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest;
  * Billing Request Flows can be created to enable a payer to authorise a payment created for a scheme with strong payer
  * authorisation (such as open banking single payments).
  */
-final class Flow extends \Dmorenof\SdkRuntime\DTO
+final class Flow extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

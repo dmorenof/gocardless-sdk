@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Balance\MultiResource\Response;
 
-final class BalancesDTO extends \Dmorenof\SdkRuntime\DTO
+final class BalancesDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The total amount in the balance, defined as the sum of all debits subtracted from the sum of all credits,

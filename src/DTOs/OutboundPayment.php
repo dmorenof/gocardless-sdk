@@ -17,7 +17,7 @@ namespace GoCardlessSDK\DTOs;
  * - All POST Outbound Payment endpoints (create, withdraw, approve, cancel and etc.) share a single rate-limit group of 300 requests per minute. As initiating a payment typically requires two API calls (one to create the payment and one to approve it), this allows you to add approximately 150 outbound payments per minute.
  * - All remaining Outbound Payment endpoints are limited to 500 requests per minute.
  */
-final class OutboundPayment extends \Dmorenof\SdkRuntime\DTO
+final class OutboundPayment extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

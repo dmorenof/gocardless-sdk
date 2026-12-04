@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Responses\BillingRequests\ByBillingRequestId\Institutions\Get;
 
-final class InstitutionsInstitutionsResponse extends \Dmorenof\SdkRuntime\DTO
+final class InstitutionsInstitutionsResponse extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Flag to show if selecting this institution in the select_institution action can auto-complete the collect_bank_account action. The bank can return the payer's bank account details to GoCardless.

@@ -11,7 +11,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * Currently, for Anti Money Laundering reasons, any creditors you add must be directly related to your organisation.
  */
-final class Creditor extends \Dmorenof\SdkRuntime\DTO
+final class Creditor extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

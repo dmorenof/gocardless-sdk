@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\OutboundPayments\Withdrawal\Post\OutboundPayments;
 
-final class PaymentsLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class PaymentsLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the creditor who sends the outbound payment.

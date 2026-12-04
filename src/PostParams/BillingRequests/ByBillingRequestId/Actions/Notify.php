@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\BillingRequests\ByBillingRequestId\Actions;
 
-final class Notify extends \Dmorenof\SdkRuntime\DTO
+final class Notify extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

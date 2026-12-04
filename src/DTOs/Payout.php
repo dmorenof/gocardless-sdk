@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * Payouts represent transfers from GoCardless to a [creditor](https://docs.gocardless.com/docs/api-reference/creditor). Each payout contains the funds collected from one or many [payments](https://docs.gocardless.com/docs/api-reference/payment). All the payments in a payout will have been collected in the same currency. Payouts are created automatically after a payment has been successfully collected.
  */
-final class Payout extends \Dmorenof\SdkRuntime\DTO
+final class Payout extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'amount',

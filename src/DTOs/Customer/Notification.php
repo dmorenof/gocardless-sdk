@@ -19,7 +19,7 @@ namespace GoCardlessSDK\DTOs\Customer;
  *
  * <p class="restricted-notice"><strong>Restricted</strong>: This API is currently only available for approved integrators - please <a href="mailto:help&#64;gocardless.com">get in touch</a> if you would like to use this API.</p>
  */
-final class Notification extends \Dmorenof\SdkRuntime\DTO
+final class Notification extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

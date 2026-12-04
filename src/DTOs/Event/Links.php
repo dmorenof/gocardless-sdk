@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Event;
 /**
  * EventLinks
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of a [bank authorisation](https://docs.gocardless.com/docs/api-reference/bank-authorisation).

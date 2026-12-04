@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Subscription\PaginationMeta;
 
-final class CursorsDTO extends \Dmorenof\SdkRuntime\DTO
+final class CursorsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'after',

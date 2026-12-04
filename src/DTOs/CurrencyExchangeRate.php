@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * Currency exchange rates from our foreign exchange provider.
  */
-final class CurrencyExchangeRate extends \Dmorenof\SdkRuntime\DTO
+final class CurrencyExchangeRate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'rate',

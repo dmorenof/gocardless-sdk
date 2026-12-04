@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\CustomerNotifications\ByCustomerNotificationId\Actions;
 
-final class Handle extends \Dmorenof\SdkRuntime\DTO
+final class Handle extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

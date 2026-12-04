@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BillingRequests\ByBillingRequestId\Actions\CollectCustomerDetails\Post\BillingRequests;
 
-final class RequestsCustomerRequest extends \Dmorenof\SdkRuntime\DTO
+final class RequestsCustomerRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'company_name' => [

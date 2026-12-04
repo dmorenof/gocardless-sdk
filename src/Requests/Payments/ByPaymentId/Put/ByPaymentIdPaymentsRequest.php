@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Payments\ByPaymentId\Put;
 
-final class ByPaymentIdPaymentsRequest extends \Dmorenof\SdkRuntime\DTO
+final class ByPaymentIdPaymentsRequest extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Customer\Metadata $metadata;
     /**

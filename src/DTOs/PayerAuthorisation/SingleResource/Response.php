@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\PayerAuthorisation\SingleResource;
 /**
  * PayerAuthorisationSingleResourceResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\PayerAuthorisation $payer_authorisations;
 

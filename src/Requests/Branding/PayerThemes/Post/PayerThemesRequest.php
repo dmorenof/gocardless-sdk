@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Branding\PayerThemes\Post;
 
-final class PayerThemesRequest extends \Dmorenof\SdkRuntime\DTO
+final class PayerThemesRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Colour for buttons background (hexcode)

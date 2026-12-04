@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Responses\Errors;
 
-final class Status500Response extends \Dmorenof\SdkRuntime\DTO
+final class Status500Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'error',

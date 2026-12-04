@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\NegativeBalanceLimit;
 /**
  * NegativeBalanceLimitLinks
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the creator_user who created this limit

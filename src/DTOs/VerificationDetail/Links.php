@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\VerificationDetail;
 /**
  * VerificationDetailLinks
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the [creditor](https://docs.gocardless.com/docs/api-reference/creditor)

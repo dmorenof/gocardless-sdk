@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\Mandates\ByMandateId\Actions;
 
-final class Reinstate extends \Dmorenof\SdkRuntime\DTO
+final class Reinstate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

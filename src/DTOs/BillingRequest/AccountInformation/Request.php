@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\AccountInformation;
  *
  * Request for account information
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country_code',

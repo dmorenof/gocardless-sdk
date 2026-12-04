@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\DTOs\Payout\Fx;
 
-final class FxAmountDTO extends \Dmorenof\SdkRuntime\OneOf
+final class FxAmountDTO extends \SDKGenerator\Runtime\OneOf
 {
     protected const array TYPES = ['string', 'int'];
     protected const array SELECTOR = [

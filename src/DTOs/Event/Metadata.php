@@ -13,6 +13,6 @@ namespace GoCardlessSDK\DTOs\Event;
  * This field will only be populated if the `details[origin]` field is `api` otherwise it will be an empty object.
  *
  */
-final class Metadata extends \Dmorenof\SdkRuntime\DTO
+final class Metadata extends \SDKGenerator\Runtime\DTO
 {
 }

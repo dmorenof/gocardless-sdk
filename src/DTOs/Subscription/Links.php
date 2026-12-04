@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Subscription;
 /**
  * SubscriptionLinks
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the associated [mandate](https://docs.gocardless.com/docs/api-reference/mandate) which the subscription will create payments against.

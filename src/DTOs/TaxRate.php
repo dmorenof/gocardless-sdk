@@ -11,7 +11,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * We also maintain a [static list of the tax rates for each jurisdiction](https://docs.gocardless.com/docs/api-reference/tax-rates).
  */
-final class TaxRate extends \Dmorenof\SdkRuntime\DTO
+final class TaxRate extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'end_date',

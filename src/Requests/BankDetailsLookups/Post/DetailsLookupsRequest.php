@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\BankDetailsLookups\Post;
 
-final class DetailsLookupsRequest extends \Dmorenof\SdkRuntime\DTO
+final class DetailsLookupsRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The account holder name associated with the account number (if available). If provided and the country code is GB, a payer name verification will be performed.

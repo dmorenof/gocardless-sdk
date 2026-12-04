@@ -34,7 +34,7 @@ namespace GoCardlessSDK\DTOs;
  *   This API is currently only available for GoCardless Protect+ integrators - please <a href="mailto:help&#64;gocardless.com">get in touch</a> if you would like to use this API.
  * </p>
  */
-final class Block extends \Dmorenof\SdkRuntime\DTO
+final class Block extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

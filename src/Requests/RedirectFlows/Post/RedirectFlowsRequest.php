@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\RedirectFlows\Post;
 
-final class RedirectFlowsRequest extends \Dmorenof\SdkRuntime\DTO
+final class RedirectFlowsRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'session_token',

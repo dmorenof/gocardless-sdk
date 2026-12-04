@@ -11,7 +11,7 @@ namespace GoCardlessSDK\DTOs;
  * integration will encounter in the real world. These endpoints are only active in the
  * sandbox environment.
  */
-final class ScenarioSimulator extends \Dmorenof\SdkRuntime\DTO
+final class ScenarioSimulator extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'id',

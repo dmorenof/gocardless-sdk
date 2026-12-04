@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\BillingRequest\Mandate;
  *
  * Request for a mandate
  */
-final class Request extends \Dmorenof\SdkRuntime\DTO
+final class Request extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\Enums\BillingRequest\AuthorisationSource $authorisation_source;
     /**

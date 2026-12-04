@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs;
 /**
  * PayerThemeSingleResourceResponse
  */
-final class PayerThemeSingleResourceResponse extends \Dmorenof\SdkRuntime\DTO
+final class PayerThemeSingleResourceResponse extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\PayerTheme $payer_themes;
 

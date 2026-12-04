@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\PostParams\Blocks\ByBlockId\Actions;
 
-final class Enable extends \Dmorenof\SdkRuntime\DTO
+final class Enable extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'GoCardlessVersion',

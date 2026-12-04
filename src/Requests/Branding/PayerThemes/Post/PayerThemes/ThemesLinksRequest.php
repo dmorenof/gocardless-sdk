@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\Branding\PayerThemes\Post\PayerThemes;
 
-final class ThemesLinksRequest extends \Dmorenof\SdkRuntime\DTO
+final class ThemesLinksRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the creditor the payer theme belongs to

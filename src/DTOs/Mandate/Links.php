@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs\Mandate;
 /**
  * MandateLinks
  */
-final class Links extends \Dmorenof\SdkRuntime\DTO
+final class Links extends \SDKGenerator\Runtime\DTO
 {
     /**
      * ID of the associated [creditor](https://docs.gocardless.com/docs/api-reference/creditor).

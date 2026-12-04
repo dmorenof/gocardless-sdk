@@ -7,7 +7,7 @@ namespace GoCardlessSDK\DTOs;
 /**
  * LogoSingleResourceResponse
  */
-final class LogoSingleResourceResponse extends \Dmorenof\SdkRuntime\DTO
+final class LogoSingleResourceResponse extends \SDKGenerator\Runtime\DTO
 {
     public \GoCardlessSDK\DTOs\Logo $logos;
 

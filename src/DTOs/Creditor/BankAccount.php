@@ -13,7 +13,7 @@ namespace GoCardlessSDK\DTOs\Creditor;
  *
  * <p class="restricted-notice"><strong>Restricted</strong>: This API is not available for partner integrations.</p>
  */
-final class BankAccount extends \Dmorenof\SdkRuntime\DTO
+final class BankAccount extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

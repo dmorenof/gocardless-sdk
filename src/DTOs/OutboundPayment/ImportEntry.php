@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs\OutboundPayment;
  *
  * Import Entries are the individual rows of an outbound payment import, representing each payment to be created.
  */
-final class ImportEntry extends \Dmorenof\SdkRuntime\DTO
+final class ImportEntry extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;

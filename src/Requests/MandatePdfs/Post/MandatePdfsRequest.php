@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace GoCardlessSDK\Requests\MandatePdfs\Post;
 
-final class MandatePdfsRequest extends \Dmorenof\SdkRuntime\DTO
+final class MandatePdfsRequest extends \SDKGenerator\Runtime\DTO
 {
     protected const array VALIDATION = [
         'address_line1' => [

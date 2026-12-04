@@ -7,7 +7,7 @@ namespace GoCardlessSDK\Requests\RedirectFlows\Post\RedirectFlows;
 /**
  * Customer information used to prefill the payment page so your customer doesn't have to re-type details you already hold about them. It will be stored unvalidated and the customer will be able to review and amend it before completing the form.
  */
-final class PrefilledCustomerRequest extends \Dmorenof\SdkRuntime\DTO
+final class PrefilledCustomerRequest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The first line of the customer's address.

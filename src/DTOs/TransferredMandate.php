@@ -9,7 +9,7 @@ namespace GoCardlessSDK\DTOs;
  *
  * Mandates that have been transferred using Current Account Switch Service
  */
-final class TransferredMandate extends \Dmorenof\SdkRuntime\DTO
+final class TransferredMandate extends \SDKGenerator\Runtime\DTO
 {
     protected const string ADDITIONAL_PROPERTIES_TYPE = 'mixed';
     protected const bool ADDITIONAL_PROPERTIES_NULLABLE = false;
