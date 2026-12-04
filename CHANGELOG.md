@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## [0.4.0] - 2026-12-04
 
 - Regenerate with sdk-generator 2.0.0 from the updated GoCardless OpenAPI document. Add typed customer date-of-birth submission and incorporate the latest payer-name verification documentation and bank-authorisation enum values.
 - The provider describes a 200 response on idempotent resubmission but declares only 201. Record the narrow local contract adjustment in NOTICE.md; synthetic transport tests exercise both success statuses and rejection of an undocumented 202.
